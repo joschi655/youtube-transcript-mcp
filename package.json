@@ -1,0 +1,16 @@
+{
+  "name": "youtube-transcript-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing YouTube transcripts via yt-dlp. Zero runtime dependencies.",
+  "private": true,
+  "type": "module",
+  "module": "src/index.ts",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  }
+}
